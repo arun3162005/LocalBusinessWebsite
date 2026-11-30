@@ -1,0 +1,119 @@
+================================================================================
+THE ROAST & CRUMB — LOCAL CAFE WEBSITE & BOOKING SYSTEM
+Project Description, Architecture & Step-by-Step Customization Guide
+================================================================================
+
+1. PROJECT OVERVIEW & DESCRIPTION
+--------------------------------------------------------------------------------
+"The Roast & Crumb" is a fast, mobile-first local business website tailored for
+an Indian neighborhood cafe and bakery. Built as a zero-dependency, single-file
+web application (HTML5, Tailwind CSS via CDN, and Vanilla JavaScript), it is
+designed to convert local visitors into table bookings, catering leads, and
+WhatsApp takeaway orders without requiring app downloads or slow page loads.
+
+Key Features Included:
+  * Mobile-Responsive Artisan UI: Warm espresso, cream, and terracotta palette
+    with Playfair Display & Inter typography, sticky navigation, and mobile drawer.
+  * Filterable Indian Cafe Menu (₹ INR): 15 items organized across "Chai &
+    Filter Kaapi", "Snacks & Chaats", and "Bakery & Sweets", each featuring a
+    one-tap "Order on WhatsApp" button.
+  * Booking & Lead Capture Form: Supports Table Reservations, Private Events
+    (kitty parties/birthdays), and Office Catering Orders with date, time,
+    party size, and dietary/Jain notes.
+  * Direct WhatsApp Click-to-Chat Integration: Floating expandable WhatsApp chat
+    widget, quick-order buttons, and post-booking WhatsApp forwarding—using
+    native https://wa.me/ deep links (zero API cost).
+  * Interactive Google Maps & Location Section: Responsive map iframe, street
+    address, opening hours, parking/metro details, and one-tap directions/call.
+  * PIN-Protected Staff / Admin Dashboard: Accessible via "Staff / Admin" in the
+    header or footer (Demo PIN: 1234). Managers can view KPI stats, search or
+    filter leads by status (New, Confirmed, Completed), send one-click WhatsApp
+    confirmation replies to guests, delete entries, and export leads to CSV.
+
+
+2. HOW TO CUSTOMIZE YOUR CAFE DETAILS (STEP-BY-STEP)
+--------------------------------------------------------------------------------
+Open `index.html` in any code editor (such as VS Code, Notepad++, or Sublime
+Text) and follow the steps below:
+
+A. CHANGE THE WHATSAPP PHONE NUMBER
+   1. Locate the `<script>` section near the bottom of `index.html`.
+   2. Find line:
+        const CAFE_WHATSAPP_NUMBER = '919876543210';
+   3. Replace `'919876543210'` with your country code (`91` for India) followed
+      immediately by your 10-digit WhatsApp Business number.
+      * IMPORTANT: Do NOT include a `+` sign, spaces, or dashes.
+      * Example for +91 98450 12345 -> `'919845012345'`
+   4. Also update the clickable phone call link in the Location section:
+      Search for `tel:+919876543210` and `+91 98765 43210` and replace them
+      with your cafe's display phone number.
+
+B. CHANGE THE GOOGLE MAPS LOCATION EMBED
+   1. Open Google Maps (https://maps.google.com) in your web browser.
+   2. Search for your exact cafe address or drop a pin at your shop location.
+   3. Click the "Share" button, then select the "Embed a map" tab.
+   4. Click "COPY HTML". You will get an `<iframe>` tag containing a long
+      `src="https://www.google.com/maps/embed?pb=..."` URL.
+   5. In `index.html`, search for `id="location"` and find the `<iframe>` tag.
+   6. Replace ONLY the `src="..."` attribute value with your copied embed URL.
+   7. Also update the "Get Directions" link (`href="https://www.google.com/maps/search/..."`)
+      and the visible street address text right beside the map.
+
+C. CHANGE THE ADMIN DASHBOARD PIN
+   1. In the `<script>` section of `index.html`, find:
+        const DEMO_ADMIN_PIN = '1234';
+   2. Change `'1234'` to your preferred 4-to-6 digit manager PIN.
+   3. Optional: Remove the `One-Click Demo PIN (1234)` button and footer hint
+      before publishing to a live customer-facing domain.
+
+D. EDIT MENU ITEMS, PRICES & CATEGORIES
+   1. In the `<script>` section of `index.html`, locate the `MENU_ITEMS` array.
+   2. Each item follows this structure:
+        {
+          id: 1,
+          category: 'chai-kaapi', // Must match: 'chai-kaapi', 'snacks-chaats', or 'bakery-sweets'
+          name: 'Traditional Brass-Pot Filter Kaapi',
+          price: '₹60',
+          tag: 'House Bestseller',
+          desc: 'Short appetizing description of the item.'
+        }
+   3. Edit any `name`, `price`, `tag`, or `desc`, or copy-paste an object block
+      with a unique `id` to add new dishes.
+
+E. CHANGE CAFE NAME, HOURS & HERO IMAGE
+   1. Use Find & Replace (`Ctrl+H` or `Cmd+H`) to replace `The Roast & Crumb`
+      with your cafe's brand name.
+   2. Update opening hours in the top announcement bar and the `#location`
+      section.
+   3. To swap the Hero photo, find the `<img>` tag inside `<section id="top">`
+      and replace its `src="..."` URL with a high-resolution photo of your cafe
+      or signature dishes.
+
+
+3. HOW DATA STORAGE WORKS & UPGRADING TO A LIVE CLOUD DATABASE
+--------------------------------------------------------------------------------
+Current Prototype Storage (`localStorage`):
+  * Inquiries submitted through the form are saved in the browser's
+    `localStorage` under the key `roast_and_crumb_inquiries_v1`.
+  * This means entries persist if you refresh the page on the same device,
+    making it ideal for demos, client pitches, and local testing.
+
+Upgrading for Multi-Device Production Use:
+  * Because `localStorage` is local to each visitor's device, connect a shared
+    backend before going live so bookings made on a customer's phone appear on
+    the cafe manager's tablet/PC:
+      1. Firebase Firestore + Firebase Auth (Real-time sync + staff login)
+      2. Supabase (PostgreSQL database with instant REST/JS SDK)
+      3. Google Sheets via Google Apps Script (Free, zero-maintenance backend
+         that logs every booking directly into a spreadsheet)
+
+
+4. FREE DEPLOYMENT / HOSTING STEPS
+--------------------------------------------------------------------------------
+Because the entire site lives inside a single `index.html` file, you can deploy
+it live with free SSL (`https://`) in under 2 minutes:
+  * Netlify Drop: Go to https://app.netlify.com/drop and drag-and-drop the
+    folder containing `index.html`.
+  * Vercel / Cloudflare Pages: Push `index.html` to a GitHub repository and
+    connect it to Vercel or Cloudflare Pages for automatic deployments.
+================================================================================

@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Roast & Crumb — Brass-Pot Filter Kaapi, Kadak Masala Chai, Snacks, Chaats & Neighborhood Eggless Bakery on 12th Main, Indiranagar. Book a table or order ahead on WhatsApp." />
+  <title>The Roast &amp; Crumb | Filter Kaapi, Kadak Chai &amp; Neighborhood Bakery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: {
+              950: '#1A110B',
+              900: '#2C1E16',
+              800: '#3E2B20',
+              700: '#543B2D',
+              600: '#735340',
+            },
+            cream: {
+              50: '#FDFBF7',
+              100: '#F8F3EB',
+              200: '#EFE6D8',
+              300: '#E2D3BC',
+            },
+            terracotta: {
+              500: '#C85A32',
+              600: '#B04A25',
+              700: '#913A1B',
+              100: '#FAE8E0',
+            },
+            sage: {
+              600: '#4A6B53',
+              100: '#E7EFE9',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F3EB;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C8B6A2;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9E8872;
+    }
+    @keyframes floatPulse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .whatsapp-float {
+      animation: floatPulse 3.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-cream-50 text-espresso-900 font-sans antialiased selection:bg-terracotta-500 selection:text-white">
+
+  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-espresso-900 text-cream-100 text-xs sm:text-sm py-2 px-4 text-center">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="inline-flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Open Today: <strong>7:30 AM – 10:30 PM</strong></span>
+      </span>
+      <span class="hidden sm:inline text-espresso-600">|</span>
+      <span>Hot Bun Maska, Fresh Veg Puffs &amp; Brass-Pot Filter Kaapi served all day</span>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER / NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-espresso-900 text-cream-50 flex items-center justify-center shadow-sm group-hover:bg-terracotta-500 transition-colors">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+              <line x1="6" y1="2" x2="6" y2="4"/>
+              <line x1="10" y1="2" x2="10" y2="4"/>
+              <line x1="14" y1="2" x2="14" y2="4"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-espresso-900 block leading-none">The Roast &amp; Crumb</span>
+            <span class="text-[11px] uppercase tracking-widest text-terracotta-600 font-semibold">Filter Kaapi • Chai • Bakery</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-espresso-700">
+          <a href="#menu" class="hover:text-terracotta-600 transition-colors">Menu</a>
+          <a href="#booking" class="hover:text-terracotta-600 transition-colors">Reservations</a>
+          <a href="#reviews" class="hover:text-terracotta-600 transition-colors">Reviews</a>
+          <a href="#location" class="hover:text-terracotta-600 transition-colors">Hours &amp; Map</a>
+          <button onclick="openAdminModal()" class="text-espresso-600 hover:text-espresso-900 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg hover:bg-cream-200/70 transition-colors text-xs font-semibold">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            <span>Staff / Admin</span>
+            <span id="navBadgeCount" class="ml-0.5 bg-terracotta-500 text-white text-[10px] px-1.5 py-0.2 rounded-full">1</span>
+          </button>
+        </nav>
+
+        <!-- Desktop CTAs -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a id="headerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-600/30 bg-emerald-50 text-emerald-800 hover:bg-emerald-600 hover:text-white text-sm font-semibold transition-all">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span>Order on WhatsApp</span>
+          </a>
+          <a href="#booking"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold shadow-sm transition-all">
+            <span>Book a Table</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-espresso-900 hover:bg-cream-200 transition-colors">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream-100 border-b border-cream-200 px-4 pt-3 pb-5 space-y-3">
+      <a href="#menu" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-medium text-espresso-800 hover:bg-cream-200">Curated Menu</a>
+      <a href="#booking" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-medium text-espresso-800 hover:bg-cream-200">Book a Table</a>
+      <a href="#reviews" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-medium text-espresso-800 hover:bg-cream-200">Customer Reviews</a>
+      <a href="#location" onclick="closeMobileMenu()" class="block py-2 px-3 rounded-xl font-medium text-espresso-800 hover:bg-cream-200">Location &amp; Hours</a>
+      <button onclick="closeMobileMenu(); openAdminModal();" class="w-full text-left py-2 px-3 rounded-xl font-medium text-espresso-700 hover:bg-cream-200 flex items-center justify-between">
+        <span>Staff / Admin Dashboard</span>
+        <span id="mobileBadgeCount" class="bg-terracotta-500 text-white text-xs px-2 py-0.5 rounded-full">1</span>
+      </button>
+      <div class="grid grid-cols-2 gap-2.5 pt-2">
+        <a href="#booking" onclick="closeMobileMenu()" class="text-center py-3 px-4 rounded-xl bg-terracotta-500 text-white font-semibold text-sm shadow-sm">
+          Book a Table
+        </a>
+        <a id="mobileMenuWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="text-center py-3 px-4 rounded-xl bg-emerald-600 text-white font-semibold text-sm shadow-sm">
+          WhatsApp Order
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="top" class="relative overflow-hidden pt-8 pb-16 sm:pt-14 sm:pb-24">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-terracotta-100/70 blur-3xl -z-10"></div>
+    <div class="absolute top-1/2 -left-24 w-80 h-80 rounded-full bg-cream-200/80 blur-3xl -z-10"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream-200/80 border border-cream-300 text-espresso-800 text-xs sm:text-sm font-medium">
+            <span class="text-terracotta-600 font-bold">★ 4.9</span>
+            <span>Loved by 650+ local chai &amp; kaapi regulars</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-espresso-950 leading-[1.12] tracking-tight">
+            Brass-Pot Filter Kaapi &amp; <span class="text-terracotta-600 italic">Kadak Masala Chai</span> Mornings.
+          </h1>
+
+          <p class="text-base sm:text-lg text-espresso-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Step into our cozy neighborhood adda on 12th Main. Enjoy Chikmagalur filter kaapi, freshly brewed ginger-cardamom chai, flaky bakery puffs, and Mumbai-style toasted sandwiches—book a table or order ahead on WhatsApp.
+          </p>
+
+          <!-- Primary Hero CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a href="#booking"
+               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-base shadow-lg shadow-terracotta-500/20 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>Book a Table</span>
+            </a>
+
+            <a id="heroWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-espresso-900 hover:bg-espresso-800 text-cream-50 font-semibold text-base shadow-md transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5 text-emerald-400 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Order on WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Quick Trust Highlights -->
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-cream-200 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-espresso-900">100%</p>
+              <p class="text-xs text-espresso-600">Chikmagalur Peaberry</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-espresso-900">Fresh</p>
+              <p class="text-xs text-espresso-600">Eggless Bakery Bakes</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-espresso-900">Cozy</p>
+              <p class="text-xs text-espresso-600">Verandah &amp; Indoor Adda</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-espresso-900">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x950/2C1E16/FDFBF7?text=The+Roast+%26+Crumb';"
+              alt="Cozy interior of The Roast and Crumb Indian Cafe with warm lighting and fresh bakes"
+              class="w-full h-[380px] sm:h-[460px] object-cover opacity-95"
+            />
+            <!-- Overlay Card -->
+            <div class="absolute bottom-4 left-4 right-4 bg-cream-50/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl shadow-lg border border-cream-200">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta-600">All-Day Adda Combo</span>
+                  <h3 class="font-serif text-lg font-bold text-espresso-900">Bun Maska &amp; Irani Chai Combo</h3>
+                  <p class="text-xs text-espresso-600 mt-0.5">Soft buttered fruit bun with creamy dum chai • ₹85</p>
+                </div>
+                <button onclick="quickOrderItem('Bun Maska & Irani Chai Combo', '₹85')"
+                        class="shrink-0 px-3.5 py-2 rounded-xl bg-espresso-900 hover:bg-terracotta-600 text-cream-50 text-xs font-semibold transition-colors">
+                  Quick Order
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CURATED MENU HIGHLIGHTS ==================== -->
+  <section id="menu" class="py-16 sm:py-24 bg-cream-100/70 border-y border-cream-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Freshly Brewed &amp; Baked</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-950 mt-1">Cafe Menu Highlights</h2>
+          <p class="text-espresso-700 text-sm sm:text-base mt-2 max-w-xl">
+            Tap any item to send an instant pre-filled WhatsApp takeaway order, or reserve a table to enjoy hot snacks with your gang.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap p-1.5 rounded-2xl bg-cream-200/80 border border-cream-300 self-start gap-1">
+          <button onclick="filterMenu('all')" data-cat="all" class="menu-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-espresso-900 text-cream-50 shadow-sm transition-all">
+            All Items
+          </button>
+          <button onclick="filterMenu('chai-kaapi')" data-cat="chai-kaapi" class="menu-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-espresso-700 hover:text-espresso-900 transition-all">
+            Chai &amp; Filter Kaapi
+          </button>
+          <button onclick="filterMenu('snacks-chaats')" data-cat="snacks-chaats" class="menu-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-espresso-700 hover:text-espresso-900 transition-all">
+            Snacks &amp; Chaats
+          </button>
+          <button onclick="filterMenu('bakery-sweets')" data-cat="bakery-sweets" class="menu-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-espresso-700 hover:text-espresso-900 transition-all">
+            Bakery &amp; Sweets
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div id="menuGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Custom WhatsApp Order Builder Banner -->
+      <div class="mt-10 rounded-3xl bg-espresso-900 text-cream-50 p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1.5 text-center md:text-left">
+          <div class="inline-flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider">
+            <span>Skip the Evening Rush</span>
+          </div>
+          <h3 class="font-serif text-2xl font-bold">Order Ahead via WhatsApp Express</h3>
+          <p class="text-cream-200 text-sm max-w-xl">
+            Send your chai, filter kaapi &amp; snack box order directly to our counter. Ready for pickup in 10–15 minutes with zero app downloads.
+          </p>
+        </div>
+        <a id="menuBannerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-espresso-950 font-bold text-sm shadow-lg transition-all">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>Start WhatsApp Order</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOOKING & LEAD CAPTURE SECTION ==================== -->
+  <section id="booking" class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Info Panel -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Reserve &amp; Inquire</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-950 mt-1">Book a Table or Plan a Gathering</h2>
+            <p class="text-espresso-700 text-sm sm:text-base mt-3 leading-relaxed">
+              Whether it’s an evening chai adda with friends, a family birthday high-tea, or office snack box catering, share your details and our team will confirm right away.
+            </p>
+          </div>
+
+          <!-- Inquiry Type Highlights -->
+          <div class="space-y-3.5">
+            <div class="p-4 rounded-2xl bg-cream-100 border border-cream-200 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center shrink-0 font-bold">1</div>
+              <div>
+                <h4 class="font-semibold text-espresso-900 text-sm">Instant Table Reservations</h4>
+                <p class="text-xs text-espresso-600 mt-0.5">Cozy indoor sofa booths or breezy courtyard verandah seating.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-cream-100 border border-cream-200 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center shrink-0 font-bold">2</div>
+              <div>
+                <h4 class="font-semibold text-espresso-900 text-sm">Kitty Parties, Birthdays &amp; Book Clubs</h4>
+                <p class="text-xs text-espresso-600 mt-0.5">Host up to 35 guests with custom chaat &amp; chai live counters.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-cream-100 border border-cream-200 flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center shrink-0 font-bold">3</div>
+              <div>
+                <h4 class="font-semibold text-espresso-900 text-sm">Office High-Tea &amp; Snack Box Catering</h4>
+                <p class="text-xs text-espresso-600 mt-0.5">Hot masala chai flasks, veg puffs, samosas &amp; eggless tea cakes delivered fresh.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live WhatsApp Preview Box -->
+          <div class="p-5 rounded-2xl bg-emerald-50/80 border border-emerald-200/80 space-y-2">
+            <div class="flex items-center gap-2 text-emerald-800 font-semibold text-xs uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>Instant WhatsApp Sync</span>
+            </div>
+            <p class="text-xs text-emerald-900/80 leading-relaxed">
+              After submitting the form, you’ll get an optional one-tap button to forward your exact booking summary straight to our host desk on WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form Card -->
+        <div class="lg:col-span-7">
+          <form id="bookingForm" class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-cream-200 space-y-5">
+            <div class="flex items-center justify-between border-b border-cream-200 pb-4">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-espresso-900">Reservation &amp; Inquiry Form</h3>
+                <p class="text-xs text-espresso-600">Fields marked with * are required</p>
+              </div>
+              <span class="text-xs font-medium px-3 py-1 rounded-full bg-cream-100 text-espresso-700 border border-cream-200">
+                No Prepayment Needed
+              </span>
+            </div>
+
+            <!-- Inquiry Type Selector Pills -->
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-espresso-700 mb-2">Inquiry Type *</label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="inquiryType" value="Table Reservation" checked class="peer sr-only" />
+                  <div class="text-center py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-50 text-espresso-700 text-xs sm:text-sm font-semibold peer-checked:bg-espresso-900 peer-checked:text-cream-50 peer-checked:border-espresso-900 transition-all">
+                    Table Reservation
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="inquiryType" value="Private Event" class="peer sr-only" />
+                  <div class="text-center py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-50 text-espresso-700 text-xs sm:text-sm font-semibold peer-checked:bg-espresso-900 peer-checked:text-cream-50 peer-checked:border-espresso-900 transition-all">
+                    Private Event
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="inquiryType" value="Catering Order" class="peer sr-only" />
+                  <div class="text-center py-2.5 px-3 rounded-xl border border-cream-300 bg-cream-50 text-espresso-700 text-xs sm:text-sm font-semibold peer-checked:bg-espresso-900 peer-checked:text-cream-50 peer-checked:border-espresso-900 transition-all">
+                    Catering Order
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Name & Phone -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="guestName" class="block text-xs font-semibold text-espresso-800 mb-1.5">Full Name *</label>
+                <input type="text" id="guestName" name="guestName" required placeholder="e.g., Ananya Nair"
+                       class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 placeholder-espresso-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all" />
+              </div>
+              <div>
+                <label for="guestPhone" class="block text-xs font-semibold text-espresso-800 mb-1.5">Phone / WhatsApp Number *</label>
+                <input type="tel" id="guestPhone" name="guestPhone" required placeholder="e.g., +91 98765 43210"
+                       class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 placeholder-espresso-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all" />
+              </div>
+            </div>
+
+            <!-- Email & Party Size -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="guestEmail" class="block text-xs font-semibold text-espresso-800 mb-1.5">Email Address *</label>
+                <input type="email" id="guestEmail" name="guestEmail" required placeholder="ananya@example.in"
+                       class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 placeholder-espresso-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all" />
+              </div>
+              <div>
+                <label for="partySize" class="block text-xs font-semibold text-espresso-800 mb-1.5">Party Size / Guests *</label>
+                <select id="partySize" name="partySize" required
+                        class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all">
+                  <option value="1 Guest">1 Guest (Solo / Work Corner)</option>
+                  <option value="2 Guests" selected>2 Guests</option>
+                  <option value="3–4 Guests">3–4 Guests</option>
+                  <option value="5–6 Guests">5–6 Guests</option>
+                  <option value="7–10 Guests">7–10 Guests (Group Adda)</option>
+                  <option value="15+ Guests (Event/Catering)">15+ Guests (Party / Catering)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Date & Time -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="bookingDate" class="block text-xs font-semibold text-espresso-800 mb-1.5">Preferred Date *</label>
+                <input type="date" id="bookingDate" name="bookingDate" required
+                       class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all" />
+              </div>
+              <div>
+                <label for="bookingTime" class="block text-xs font-semibold text-espresso-800 mb-1.5">Preferred Time *</label>
+                <select id="bookingTime" name="bookingTime" required
+                        class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all">
+                  <option value="08:30 AM">08:30 AM (Morning Filter Kaapi)</option>
+                  <option value="10:30 AM">10:30 AM (Breakfast &amp; Puffs)</option>
+                  <option value="01:00 PM">01:00 PM (Afternoon Lunch)</option>
+                  <option value="05:00 PM" selected>05:00 PM (Evening Chai &amp; Chaat)</option>
+                  <option value="07:30 PM">07:30 PM (Dinner &amp; Rolls)</option>
+                  <option value="09:00 PM">09:00 PM (Post-Dinner Dessert &amp; Tea)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Occasion / Notes -->
+            <div>
+              <label for="bookingNotes" class="block text-xs font-semibold text-espresso-800 mb-1.5">Occasion, Seating Preference, or Jain / Dietary Notes</label>
+              <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="e.g., Verandah table for evening rain, less sugar in chai, Jain preparation for sandwiches, or office snack box count..."
+                        class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-cream-300 text-espresso-900 placeholder-espresso-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:border-transparent transition-all"></textarea>
+            </div>
+
+            <!-- Submit Buttons -->
+            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+              <button type="submit"
+                      class="flex-1 py-3.5 px-6 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-terracotta-500/20 transition-all flex items-center justify-center gap-2">
+                <span>Confirm Inquiry</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+              </button>
+              <button type="button" onclick="sendCurrentFormToWhatsApp()"
+                      class="py-3.5 px-5 rounded-2xl border border-emerald-600/40 bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span>Send via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CUSTOMER REVIEWS ==================== -->
+  <section id="reviews" class="py-16 sm:py-24 bg-espresso-900 text-cream-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-500">Neighborhood Love</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">What Our Regulars Say</h2>
+        <p class="text-cream-200 text-sm sm:text-base mt-2">
+          Over 650 five-star reviews from morning walkers, college gangs, remote workers, and families.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="p-6 rounded-3xl bg-espresso-800/80 border border-espresso-700 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center gap-1 text-amber-400 text-sm">★★★★★</div>
+            <p class="text-cream-100 text-sm leading-relaxed">
+              “The Brass-Pot Filter Kaapi paired with flaky Paneer Puffs is my daily morning ritual. Reserved a verandah table online for Sunday family adda and the service was super warm.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-espresso-700/80">
+            <div class="w-10 h-10 rounded-full bg-terracotta-500 text-white font-bold flex items-center justify-center text-sm">RM</div>
+            <div>
+              <p class="font-semibold text-sm text-white">Rohan Menon</p>
+              <p class="text-xs text-cream-300">Local Guide • 2 weeks ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="p-6 rounded-3xl bg-espresso-800/80 border border-espresso-700 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center gap-1 text-amber-400 text-sm">★★★★★</div>
+            <p class="text-cream-100 text-sm leading-relaxed">
+              “Their WhatsApp express order feature is a lifesaver! I send my Bun Maska, Irani Chai, and Samosa Chaat order before leaving office and pick it up piping hot without waiting.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-espresso-700/80">
+            <div class="w-10 h-10 rounded-full bg-sage-600 text-white font-bold flex items-center justify-center text-sm">PS</div>
+            <div>
+              <p class="font-semibold text-sm text-white">Priya Subramanian</p>
+              <p class="text-xs text-cream-300">Evening Regular • 1 month ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="p-6 rounded-3xl bg-espresso-800/80 border border-espresso-700 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center gap-1 text-amber-400 text-sm">★★★★★</div>
+            <p class="text-cream-100 text-sm leading-relaxed">
+              “Ordered 30 high-tea snack boxes for our team workshop—Mumbai Masala Toast Sandwiches, Osmania Biscuits, and hot Kadak Chai flasks. Everything arrived right on time!”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-espresso-700/80">
+            <div class="w-10 h-10 rounded-full bg-amber-600 text-white font-bold flex items-center justify-center text-sm">SK</div>
+            <div>
+              <p class="font-semibold text-sm text-white">Siddharth Kulkarni</p>
+              <p class="text-xs text-cream-300">Corporate Catering • 3 weeks ago</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION, HOURS & INTERACTIVE MAP ==================== -->
+  <section id="location" class="py-16 sm:py-24 bg-cream-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Visit Our Adda</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-950 mt-1">Hours &amp; Location</h2>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <!-- Address -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-cream-200 text-espresso-900 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-espresso-900">Address</h4>
+                <p class="text-espresso-700 mt-0.5">No. 42, 12th Main Road, Indiranagar<br/>Bengaluru, Karnataka 560038</p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-cream-200 text-espresso-900 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div class="w-full">
+                <h4 class="font-bold text-espresso-900">Opening Hours</h4>
+                <ul class="text-espresso-700 mt-1 space-y-1">
+                  <li class="flex justify-between"><span>Mon – Fri</span> <span class="font-semibold text-espresso-900">7:30 AM – 10:00 PM</span></li>
+                  <li class="flex justify-between"><span>Sat – Sun</span> <span class="font-semibold text-espresso-900">7:30 AM – 11:00 PM</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Parking & Accessibility -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-cream-200 text-espresso-900 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="18" height="18" rx="4"/>
+                  <path d="M9 17V7h4a3 3 0 0 1 0 6H9"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-espresso-900">Parking &amp; Metro Access</h4>
+                <p class="text-espresso-700 mt-0.5">Dedicated two-wheeler &amp; car parking along 12th Main. 5-minute walk from Indiranagar Metro Station.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=Indiranagar+12th+Main+Road+Bengaluru" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-espresso-900 hover:bg-terracotta-600 text-cream-50 font-semibold text-sm transition-colors">
+              <span>Get Directions</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+              </svg>
+            </a>
+            <a href="tel:+919876543210"
+               class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-cream-300 bg-cream-100 hover:bg-cream-200 text-espresso-900 font-semibold text-sm transition-colors">
+              <span>Call +91 98765 43210</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive Google Maps Embed -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-cream-200 h-[340px] sm:h-[420px] relative">
+            <iframe
+              title="The Roast and Crumb Indiranagar Bengaluru Location Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.985595601389!2d77.63821577507645!3d12.972773987342725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16a418770391%3A0xb50f46b826501036!2s12th%20Main%20Rd%2C%20HAL%202nd%20Stage%2C%20Indiranagar%2C%20Bengaluru%2C%20Karnataka%20560038!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              class="w-full h-full border-0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-espresso-950 text-cream-200 py-12 border-t border-espresso-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-espresso-800">
+        <div>
+          <span class="font-serif text-2xl font-bold text-white">The Roast &amp; Crumb</span>
+          <p class="text-xs text-cream-300 mt-1">Brass-Pot Filter Kaapi • Kadak Masala Chai • Neighborhood Eggless Bakery</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-5 text-sm">
+          <a href="#menu" class="hover:text-white transition-colors">Menu</a>
+          <a href="#booking" class="hover:text-white transition-colors">Reservations</a>
+          <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+          <a href="#location" class="hover:text-white transition-colors">Location</a>
+          <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-espresso-800 hover:bg-espresso-700 text-cream-100 text-xs font-semibold border border-espresso-700 transition-colors">
+            <svg class="w-3.5 h-3.5 text-terracotta-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            <span>Staff / Admin Portal</span>
+          </button>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream-300/70">
+        <p>© 2026 The Roast &amp; Crumb Cafe &amp; Bakery Pvt. Ltd. All rights reserved.</p>
+        <p>Demo PIN for Staff Portal: <code class="text-cream-100 bg-espresso-800 px-1.5 py-0.5 rounded">1234</code></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP CHAT WIDGET ==================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+    <div id="whatsappWidgetPopup" class="hidden mb-3 w-72 sm:w-80 rounded-2xl bg-white shadow-2xl border border-cream-200 overflow-hidden">
+      <div class="bg-emerald-700 text-white p-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-serif font-bold">R&amp;C</div>
+          <div>
+            <p class="font-semibold text-sm leading-tight">The Roast &amp; Crumb</p>
+            <p class="text-[11px] text-emerald-100 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span> Replies in ~3 mins
+            </p>
+          </div>
+        </div>
+        <button onclick="toggleWhatsappWidget()" aria-label="Close WhatsApp Chat" class="text-white/80 hover:text-white p-1">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-4 bg-cream-50 space-y-3">
+        <div class="bg-white p-3 rounded-2xl rounded-tl-none shadow-sm border border-cream-200 text-xs text-espresso-800 leading-relaxed">
+          Namaste! 🙏 Want to reserve a table for evening chai, pre-order hot puffs &amp; filter kaapi, or ask about Jain/eggless options?
+        </div>
+        <div class="space-y-2">
+          <a id="widgetOrderLink" href="#" target="_blank" rel="noopener noreferrer"
+             class="block w-full text-center py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors">
+            ☕ Order Chai, Kaapi &amp; Snacks
+          </a>
+          <a id="widgetTableLink" href="#" target="_blank" rel="noopener noreferrer"
+             class="block w-full text-center py-2.5 px-3 rounded-xl bg-white hover:bg-cream-100 text-espresso-900 border border-cream-300 font-semibold text-xs transition-colors">
+            🪑 Quick Table Inquiry
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <button onclick="toggleWhatsappWidget()" aria-label="Chat on WhatsApp"
+            class="whatsapp-float flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl shadow-emerald-900/25 transition-all">
+      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="font-semibold text-sm hidden sm:inline">WhatsApp Us</span>
+    </button>
+  </div>
+
+  <!-- ==================== CONFIRMATION TOAST NOTIFICATION ==================== -->
+  <div id="confirmationToast" class="fixed bottom-5 left-5 right-5 sm:right-auto sm:max-w-md z-50 hidden transform transition-all duration-300">
+    <div class="rounded-2xl bg-espresso-900 text-cream-50 p-4 sm:p-5 shadow-2xl border border-espresso-700 space-y-3">
+      <div class="flex items-start justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <div>
+            <h4 id="toastTitle" class="font-bold text-sm text-white">Inquiry Received!</h4>
+            <p id="toastMessage" class="text-xs text-cream-200 mt-1 leading-relaxed">
+              Your request has been logged in our system.
+            </p>
+          </div>
+        </div>
+        <button onclick="hideToast()" aria-label="Dismiss notification" class="text-cream-300 hover:text-white p-1">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="toastActionRow" class="flex items-center gap-2 pt-1">
+        <a id="toastWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
+           class="flex-1 text-center py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-espresso-950 font-bold text-xs transition-colors">
+          Send via WhatsApp →
+        </a>
+        <button onclick="hideToast(); openAdminModal();"
+                class="py-2 px-3 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-cream-100 font-semibold text-xs border border-espresso-700 transition-colors">
+          View in Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STAFF / ADMIN MODAL (PIN + DASHBOARD) ==================== -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-espresso-950/75 backdrop-blur-sm overflow-y-auto p-3 sm:p-6">
+    <div class="min-h-full flex items-center justify-center">
+      <div class="w-full max-w-5xl rounded-3xl bg-cream-50 shadow-2xl border border-cream-300 overflow-hidden my-4">
+
+        <!-- Modal Top Bar -->
+        <div class="bg-espresso-900 text-cream-50 px-5 sm:px-8 py-4 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-terracotta-500 text-white flex items-center justify-center font-serif font-bold">
+              R&amp;C
+            </div>
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-bold leading-none">Staff &amp; Owner Dashboard</h3>
+              <p class="text-xs text-cream-300 mt-1">Manage table bookings, private events &amp; catering leads</p>
+            </div>
+          </div>
+          <button onclick="closeAdminModal()" aria-label="Close Admin Modal" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-cream-200 hover:text-white transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- STEP 1: PIN LOCK SCREEN -->
+        <div id="adminPinView" class="p-8 sm:p-12 max-w-md mx-auto text-center space-y-6">
+          <div class="w-14 h-14 rounded-2xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center mx-auto">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="font-serif text-2xl font-bold text-espresso-900">Enter Staff PIN</h4>
+            <p class="text-sm text-espresso-600 mt-1">Protected view for cafe managers. Use demo PIN <strong class="text-espresso-900">1234</strong>.</p>
+          </div>
+
+          <form onsubmit="verifyAdminPin(event)" class="space-y-4">
+            <input type="password" id="adminPinInput" maxlength="6" placeholder="••••" inputmode="numeric"
+                   class="w-full text-center tracking-[0.5em] text-2xl font-bold py-3.5 px-4 rounded-2xl bg-white border border-cream-300 text-espresso-900 focus:outline-none focus:ring-2 focus:ring-terracotta-500" />
+            <p id="pinErrorMsg" class="hidden text-xs font-semibold text-red-600">Incorrect PIN. Try 1234 or click Auto-Fill below.</p>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <button type="submit" class="flex-1 py-3 px-5 rounded-xl bg-espresso-900 hover:bg-espresso-800 text-cream-50 font-semibold text-sm transition-colors">
+                Unlock Dashboard
+              </button>
+              <button type="button" onclick="autoFillDemoPin()" class="py-3 px-4 rounded-xl bg-terracotta-100 hover:bg-terracotta-500 text-terracotta-700 hover:text-white font-semibold text-sm transition-colors">
+                One-Click Demo PIN (1234)
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- STEP 2: UNLOCKED ADMIN DASHBOARD -->
+        <div id="adminDashboardView" class="hidden p-5 sm:p-8 space-y-6">
+          <!-- KPI Summary Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            <div class="p-4 rounded-2xl bg-white border border-cream-200">
+              <p class="text-xs font-semibold text-espresso-600">Total Inquiries</p>
+              <p id="statTotal" class="font-serif text-2xl font-bold text-espresso-900 mt-1">0</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+              <p class="text-xs font-semibold text-amber-800">New / Pending</p>
+              <p id="statNew" class="font-serif text-2xl font-bold text-amber-900 mt-1">0</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+              <p class="text-xs font-semibold text-emerald-800">Confirmed</p>
+              <p id="statConfirmed" class="font-serif text-2xl font-bold text-emerald-900 mt-1">0</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-cream-200/70 border border-cream-300">
+              <p class="text-xs font-semibold text-espresso-700">Completed</p>
+              <p id="statCompleted" class="font-serif text-2xl font-bold text-espresso-900 mt-1">0</p>
+            </div>
+          </div>
+
+          <!-- Controls: Status Filter, Search & Actions -->
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-cream-200">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button onclick="setAdminFilter('All')" data-status="All" class="admin-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-espresso-900 text-cream-50">All</button>
+              <button onclick="setAdminFilter('New')" data-status="New" class="admin-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-cream-100 text-espresso-700 hover:bg-cream-200">New</button>
+              <button onclick="setAdminFilter('Confirmed')" data-status="Confirmed" class="admin-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-cream-100 text-espresso-700 hover:bg-cream-200">Confirmed</button>
+              <button onclick="setAdminFilter('Completed')" data-status="Completed" class="admin-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-cream-100 text-espresso-700 hover:bg-cream-200">Completed</button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <div class="relative flex-1 sm:w-56">
+                <input type="text" id="adminSearchInput" oninput="renderAdminLeads()" placeholder="Search name, phone, type..."
+                       class="w-full pl-9 pr-3 py-2 rounded-xl bg-cream-50 border border-cream-300 text-xs text-espresso-900 focus:outline-none focus:ring-2 focus:ring-terracotta-500" />
+                <svg class="w-4 h-4 text-espresso-600 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+              </div>
+
+              <button onclick="exportLeadsToCSV()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage-600 hover:bg-emerald-800 text-white text-xs font-semibold transition-colors">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                </svg>
+                <span>Export CSV</span>
+              </button>
+
+              <button onclick="resetDemoLeads()" class="px-3 py-2 rounded-xl border border-cream-300 hover:bg-cream-100 text-espresso-700 text-xs font-semibold transition-colors" title="Restore sample leads">
+                Reset Samples
+              </button>
+
+              <button onclick="lockAdminModal()" class="px-3 py-2 rounded-xl bg-cream-200 hover:bg-cream-300 text-espresso-900 text-xs font-semibold transition-colors">
+                Lock
+              </button>
+            </div>
+          </div>
+
+          <!-- Inquiries List -->
+          <div id="adminLeadsContainer" class="space-y-3 max-h-[52vh] overflow-y-auto pr-1">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION LOGIC ==================== -->
+  <script>
+    // =========================================================================
+    // 1. CAFE CONFIGURATION (EDIT THESE VALUES TO CUSTOMIZE YOUR CAFE)
+    // =========================================================================
+    const CAFE_WHATSAPP_NUMBER = '919876543210'; // Country code '91' + 10-digit mobile number (no '+' or spaces)
+    const DEMO_ADMIN_PIN = '1234';               // PIN to unlock Staff / Admin Portal
+    const STORAGE_KEY = 'roast_and_crumb_inquiries_v1';
+
+    // =========================================================================
+    // 2. CURATED INDIAN CAFE MENU DATA (PRICES IN ₹ INR)
+    // =========================================================================
+    const MENU_ITEMS = [
+      // Chai & Filter Kaapi
+      {
+        id: 1,
+        category: 'chai-kaapi',
+        name: 'Traditional Brass-Pot Filter Kaapi',
+        price: '₹60',
+        tag: 'House Bestseller',
+        desc: '80:20 Chikmagalur peaberry & chicory decoction frothed with farm-fresh boiled milk in a classic davara-tumbler.'
+      },
+      {
+        id: 2,
+        category: 'chai-kaapi',
+        name: 'Kadak Masala Chai',
+        price: '₹45',
+        tag: 'Assam CTC',
+        desc: 'Strong Assam tea simmered with crushed green cardamom, cloves, cinnamon, and creamy full-fat milk.'
+      },
+      {
+        id: 3,
+        category: 'chai-kaapi',
+        name: 'Ginger & Tulsi Chai',
+        price: '₹50',
+        tag: 'Immunity Brew',
+        desc: 'Freshly pounded adrak and garden tulsi leaves brewed slow for a soothing, aromatic kulhad cup.'
+      },
+      {
+        id: 4,
+        category: 'chai-kaapi',
+        name: 'Sulaimani Lemon Tea',
+        price: '₹40',
+        tag: 'Light & Spiced',
+        desc: 'Malabar-style golden black tea infused with saffron strands, crushed cardamom, mint, and a squeeze of lime.'
+      },
+      {
+        id: 5,
+        category: 'chai-kaapi',
+        name: 'Cold Coffee with Vanilla Ice Cream',
+        price: '₹120',
+        tag: 'Thick & Frothy',
+        desc: 'Chilled Chikmagalur espresso blended thick with cocoa, topped with a scoop of creamy vanilla bean ice cream.'
+      },
+
+      // Snacks & Chaats
+      {
+        id: 6,
+        category: 'snacks-chaats',
+        name: 'Bun Maska & Irani Chai Combo',
+        price: '₹85',
+        tag: 'Classic Pairing',
+        desc: 'Pillow-soft tutti-frutti bakery bun generously slathered with whipped white butter, served with creamy Irani dum chai.'
+      },
+      {
+        id: 7,
+        category: 'snacks-chaats',
+        name: 'Mumbai Masala Toast Sandwich',
+        price: '₹95',
+        tag: 'Street Favorite',
+        desc: 'Crisp three-layer toast stuffed with spiced potato masala, beetroot, cucumber, Amul cheese, and fiery green chutney.'
+      },
+      {
+        id: 8,
+        category: 'snacks-chaats',
+        name: 'Classic Samosa Chaat',
+        price: '₹90',
+        tag: 'Tangy & Crisp',
+        desc: 'Crushed Punjabi aloo samosas topped with spiced ragda, whisked dahi, tamarind-date chutney, and nylon sev.'
+      },
+      {
+        id: 9,
+        category: 'snacks-chaats',
+        name: 'Paneer Tikka Kathi Roll',
+        price: '₹140',
+        tag: 'Hearty Bite',
+        desc: 'Char-grilled tandoori malai paneer, pickled onions, and mint mayo wrapped inside a flaky tawa paratha.'
+      },
+      {
+        id: 10,
+        category: 'snacks-chaats',
+        name: 'Peri-Peri Masala Fries',
+        price: '₹110',
+        tag: 'Sharing Bowl',
+        desc: 'Golden crisp potato fries tossed in our house chaat-peri-peri spice dust with garlic dip.'
+      },
+
+      // Bakery & Sweets
+      {
+        id: 11,
+        category: 'bakery-sweets',
+        name: 'Eggless Plum & Tutti Frutti Cake',
+        price: '₹75',
+        tag: '100% Eggless',
+        desc: 'Nostalgic Iyengar-bakery style rich butter sponge studded with candied fruit peels and roasted cashews.'
+      },
+      {
+        id: 12,
+        category: 'bakery-sweets',
+        name: 'Fresh Veg Puff / Paneer Puff',
+        price: '₹55',
+        tag: 'Hot From Oven',
+        desc: 'Flaky golden-baked puff pastry layers filled with spiced masala vegetables or smoky paneer bhurji.'
+      },
+      {
+        id: 13,
+        category: 'bakery-sweets',
+        name: 'Osmania Biscuits (Plate of 6)',
+        price: '₹60',
+        tag: 'Chai Companion',
+        desc: 'Melt-in-the-mouth Hyderabadi sweet-and-salty shortbread biscuits baked fresh every morning.'
+      },
+      {
+        id: 14,
+        category: 'bakery-sweets',
+        name: 'Warm Gulab Jamun with Rabri',
+        price: '₹110',
+        tag: 'Chef Special',
+        desc: 'Soft khoya jamuns soaked in rose-cardamom syrup, served warm over chilled saffron-pista rabri.'
+      },
+      {
+        id: 15,
+        category: 'bakery-sweets',
+        name: 'Elaneer / Tender Coconut Pudding',
+        price: '₹130',
+        tag: 'Kerala Special',
+        desc: 'Silky chilled tender coconut milk soufflé layered with delicate malai pulp and toasted almond slivers.'
+      }
+    ];
+
+    // =========================================================================
+    // 3. SAMPLE INQUIRIES & PERSISTENT LOCALSTORAGE STATE
+    // =========================================================================
+    function getFutureDateString(daysOffset) {
+      const d = new Date();
+      d.setDate(d.getDate() + daysOffset);
+      return d.toISOString().split('T')[0];
+    }
+
+    const SAMPLE_INQUIRIES = [
+      {
+        id: 'INQ-1042',
+        name: 'Ananya Nair',
+        phone: '+91 98450 67231',
+        email: 'ananya.nair@studioindiranagar.in',
+        type: 'Table Reservation',
+        date: getFutureDateString(1),
+        time: '05:00 PM',
+        partySize: '3–4 Guests',
+        notes: 'Evening chai & chaat adda with colleagues. Verandah table preferred; 1 Mumbai Masala Toast in Jain prep.',
+        status: 'New',
+        createdAt: 'Today, 11:20 AM'
+      },
+      {
+        id: 'INQ-1041',
+        name: 'Vikramaditya Rao',
+        phone: '+91 99001 44892',
+        email: 'vikram.rao@koramangalatech.in',
+        type: 'Catering Order',
+        date: getFutureDateString(3),
+        time: '05:00 PM',
+        partySize: '15+ Guests (Event/Catering)',
+        notes: '2 large flasks of Kadak Masala Chai (less sugar) + 25 Paneer Puffs & 3 plates Osmania Biscuits for office townhall.',
+        status: 'Confirmed',
+        createdAt: 'Yesterday, 6:15 PM'
+      },
+      {
+        id: 'INQ-1040',
+        name: 'Meera Deshmukh',
+        phone: '+91 98204 11905',
+        email: 'meera.deshmukh@gmail.com',
+        type: 'Private Event',
+        date: getFutureDateString(-2),
+        time: '07:30 PM',
+        partySize: '15+ Guests (Event/Catering)',
+        notes: 'Family birthday high-tea for 20 guests. Live Samosa Chaat counter, Filter Kaapi & Eggless Plum Cake.',
+        status: 'Completed',
+        createdAt: '3 days ago'
+      }
+    ];
+
+    function loadInquiries() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (err) {
+        console.warn('localStorage unavailable, falling back to memory:', err);
+      }
+      return JSON.parse(JSON.stringify(SAMPLE_INQUIRIES));
+    }
+
+    function saveInquiries() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(inquiries));
+      } catch (err) {
+        console.warn('Could not save to localStorage:', err);
+      }
+    }
+
+    let inquiries = loadInquiries();
+    let currentAdminFilter = 'All';
+    let isAdminUnlocked = false;
+    let toastTimeout = null;
+
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${CAFE_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('bookingDate');
+      if (dateInput) {
+        dateInput.value = getFutureDateString(1);
+        dateInput.min = getFutureDateString(0);
+      }
+
+      const generalOrderMsg = "Namaste The Roast & Crumb! ☕ I'd like to place a quick pickup order:\n• 2x Kadak Masala Chai (₹45 each)\n• 1x Bun Maska & Irani Chai Combo (₹85)\n\nPickup in ~15 mins.";
+      const quickTableMsg = "Namaste The Roast & Crumb! 🪑 I'd like to check table availability for evening chai & snacks today.";
+
+      document.getElementById('headerWhatsappBtn').href = buildWhatsAppUrl(generalOrderMsg);
+      document.getElementById('mobileMenuWhatsappBtn').href = buildWhatsAppUrl(generalOrderMsg);
+      document.getElementById('heroWhatsappBtn').href = buildWhatsAppUrl(generalOrderMsg);
+      document.getElementById('menuBannerWhatsappBtn').href = buildWhatsAppUrl(generalOrderMsg);
+      document.getElementById('widgetOrderLink').href = buildWhatsAppUrl(generalOrderMsg);
+      document.getElementById('widgetTableLink').href = buildWhatsAppUrl(quickTableMsg);
+
+      renderMenu('all');
+      updateBadges();
+    });
+
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    // Render Menu Items with Filter
+    function renderMenu(category) {
+      const grid = document.getElementById('menuGrid');
+      const filtered = category === 'all'
+        ? MENU_ITEMS
+        : MENU_ITEMS.filter(item => item.category === category);
+
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.classList.remove('text-espresso-700', 'hover:text-espresso-900');
+          btn.classList.add('bg-espresso-900', 'text-cream-50', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-espresso-900', 'text-cream-50', 'shadow-sm');
+          btn.classList.add('text-espresso-700', 'hover:text-espresso-900');
+        }
+      });
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="rounded-3xl bg-white p-6 border border-cream-200 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-terracotta-100 text-terracotta-700">
+                ${item.tag}
+              </span>
+              <span class="font-serif text-lg font-bold text-espresso-900">${item.price}</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-espresso-950">${item.name}</h3>
+            <p class="text-xs sm:text-sm text-espresso-700 leading-relaxed">${item.desc}</p>
+          </div>
+
+          <div class="pt-3 border-t border-cream-100 flex items-center justify-between gap-2">
+            <button onclick="quickOrderItem('${item.name.replace(/'/g, "\\'")}', '${item.price}')"
+                    class="w-full py-2.5 px-4 rounded-xl bg-cream-100 hover:bg-emerald-600 text-espresso-900 hover:text-white font-semibold text-xs transition-colors flex items-center justify-center gap-2">
+              <span>Order on WhatsApp</span>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterMenu(category) {
+      renderMenu(category);
+    }
+
+    function quickOrderItem(itemName, price) {
+      const msg = `Namaste The Roast & Crumb! ☕ I'd like to place a takeaway order:\n• 1x ${itemName} (${price})\n\nPickup time: In ~15 mins`;
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    function toggleWhatsappWidget() {
+      const popup = document.getElementById('whatsappWidgetPopup');
+      popup.classList.toggle('hidden');
+    }
+
+    // Handle Booking / Lead Capture Form Submission
+    document.getElementById('bookingForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const formData = new FormData(e.target);
+      const inquiryType = formData.get('inquiryType') || 'Table Reservation';
+      const name = document.getElementById('guestName').value.trim();
+      const phone = document.getElementById('guestPhone').value.trim();
+      const email = document.getElementById('guestEmail').value.trim();
+      const partySize = document.getElementById('partySize').value;
+      const date = document.getElementById('bookingDate').value;
+      const time = document.getElementById('bookingTime').value;
+      const notes = document.getElementById('bookingNotes').value.trim();
+
+      const newLead = {
+        id: 'INQ-' + Math.floor(1043 + Math.random() * 8900),
+        name,
+        phone,
+        email,
+        type: inquiryType,
+        date,
+        time,
+        partySize,
+        notes: notes || 'No special notes provided.',
+        status: 'New',
+        createdAt: 'Just now'
+      };
+
+      inquiries.unshift(newLead);
+      saveInquiries();
+      updateBadges();
+      if (isAdminUnlocked) {
+        renderAdminLeads();
+      }
+
+      const waMsg = formatInquiryForWhatsApp(newLead);
+      const waUrl = buildWhatsAppUrl(waMsg);
+
+      showToast(
+        `${inquiryType} Confirmed (${newLead.id})`,
+        `Thanks, ${name}! We've logged your ${partySize} request for ${date} at ${time}.`,
+        waUrl
+      );
+
+      document.getElementById('guestName').value = '';
+      document.getElementById('guestPhone').value = '';
+      document.getElementById('guestEmail').value = '';
+      document.getElementById('bookingNotes').value = '';
+    });
+
+    function sendCurrentFormToWhatsApp() {
+      const inquiryType = document.querySelector('input[name="inquiryType"]:checked')?.value || 'Table Reservation';
+      const name = document.getElementById('guestName').value.trim() || 'Guest';
+      const partySize = document.getElementById('partySize').value;
+      const date = document.getElementById('bookingDate').value;
+      const time = document.getElementById('bookingTime').value;
+      const notes = document.getElementById('bookingNotes').value.trim();
+
+      const msg = `Namaste The Roast & Crumb! 🙏 I'd like to request a *${inquiryType}*:\n` +
+                  `• Name: ${name}\n` +
+                  `• Party Size: ${partySize}\n` +
+                  `• Date & Time: ${date} at ${time}\n` +
+                  (notes ? `• Notes: ${notes}` : '');
+
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    function formatInquiryForWhatsApp(lead) {
+      return `Namaste The Roast & Crumb! 🙏 I just submitted a *${lead.type}* (Ref: ${lead.id}):\n` +
+             `• Name: ${lead.name}\n` +
+             `• Party Size: ${lead.partySize}\n` +
+             `• Date & Time: ${lead.date} at ${lead.time}\n` +
+             `• Notes: ${lead.notes}`;
+    }
+
+    function showToast(title, message, whatsappUrl) {
+      const toast = document.getElementById('confirmationToast');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMessage').textContent = message;
+      const waBtn = document.getElementById('toastWhatsappBtn');
+      const actionRow = document.getElementById('toastActionRow');
+
+      if (whatsappUrl) {
+        waBtn.href = whatsappUrl;
+        actionRow.classList.remove('hidden');
+      } else {
+        actionRow.classList.add('hidden');
+      }
+
+      toast.classList.remove('hidden');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        hideToast();
+      }, 12000);
+    }
+
+    function hideToast() {
+      document.getElementById('confirmationToast').classList.add('hidden');
+    }
+
+    function updateBadges() {
+      const newCount = inquiries.filter(i => i.status === 'New').length;
+      const totalCount = inquiries.length;
+      const displayVal = newCount > 0 ? newCount : totalCount;
+
+      document.getElementById('navBadgeCount').textContent = displayVal;
+      document.getElementById('mobileBadgeCount').textContent = displayVal;
+    }
+
+    // ==================== ADMIN MODAL & DASHBOARD LOGIC ====================
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+
+      if (isAdminUnlocked) {
+        document.getElementById('adminPinView').classList.add('hidden');
+        document.getElementById('adminDashboardView').classList.remove('hidden');
+        renderAdminLeads();
+      } else {
+        document.getElementById('adminPinView').classList.remove('hidden');
+        document.getElementById('adminDashboardView').classList.add('hidden');
+        document.getElementById('pinErrorMsg').classList.add('hidden');
+        setTimeout(() => document.getElementById('adminPinInput').focus(), 100);
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function lockAdminModal() {
+      isAdminUnlocked = false;
+      document.getElementById('adminPinInput').value = '';
+      document.getElementById('adminDashboardView').classList.add('hidden');
+      document.getElementById('adminPinView').classList.remove('hidden');
+    }
+
+    function autoFillDemoPin() {
+      document.getElementById('adminPinInput').value = DEMO_ADMIN_PIN;
+      unlockAdminDashboard();
+    }
+
+    function verifyAdminPin(e) {
+      e.preventDefault();
+      const entered = document.getElementById('adminPinInput').value.trim();
+      if (entered === DEMO_ADMIN_PIN) {
+        unlockAdminDashboard();
+      } else {
+        document.getElementById('pinErrorMsg').classList.remove('hidden');
+      }
+    }
+
+    function unlockAdminDashboard() {
+      isAdminUnlocked = true;
+      document.getElementById('pinErrorMsg').classList.add('hidden');
+      document.getElementById('adminPinView').classList.add('hidden');
+      document.getElementById('adminDashboardView').classList.remove('hidden');
+      renderAdminLeads();
+    }
+
+    function setAdminFilter(status) {
+      currentAdminFilter = status;
+      document.querySelectorAll('.admin-filter-btn').forEach(btn => {
+        if (btn.dataset.status === status) {
+          btn.classList.remove('bg-cream-100', 'text-espresso-700', 'hover:bg-cream-200');
+          btn.classList.add('bg-espresso-900', 'text-cream-50');
+        } else {
+          btn.classList.remove('bg-espresso-900', 'text-cream-50');
+          btn.classList.add('bg-cream-100', 'text-espresso-700', 'hover:bg-cream-200');
+        }
+      });
+      renderAdminLeads();
+    }
+
+    function renderAdminLeads() {
+      document.getElementById('statTotal').textContent = inquiries.length;
+      document.getElementById('statNew').textContent = inquiries.filter(i => i.status === 'New').length;
+      document.getElementById('statConfirmed').textContent = inquiries.filter(i => i.status === 'Confirmed').length;
+      document.getElementById('statCompleted').textContent = inquiries.filter(i => i.status === 'Completed').length;
+
+      const searchTerm = (document.getElementById('adminSearchInput').value || '').toLowerCase().trim();
+      const container = document.getElementById('adminLeadsContainer');
+
+      const filtered = inquiries.filter(lead => {
+        const matchesStatus = currentAdminFilter === 'All' || lead.status === currentAdminFilter;
+        const matchesQuery = !searchTerm ||
+          lead.name.toLowerCase().includes(searchTerm) ||
+          lead.phone.toLowerCase().includes(searchTerm) ||
+          lead.email.toLowerCase().includes(searchTerm) ||
+          lead.type.toLowerCase().includes(searchTerm) ||
+          lead.id.toLowerCase().includes(searchTerm);
+        return matchesStatus && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 px-4 rounded-2xl bg-white border border-cream-200">
+            <p class="font-serif text-lg font-bold text-espresso-900">No matching inquiries found</p>
+            <p class="text-xs text-espresso-600 mt-1">Try clearing your search filter or submit a new booking on the page.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(lead => {
+        const badgeStyles = {
+          'New': 'bg-amber-100 text-amber-800 border-amber-200',
+          'Confirmed': 'bg-emerald-100 text-emerald-800 border-emerald-200',
+          'Completed': 'bg-cream-200 text-espresso-700 border-cream-300'
+        }[lead.status] || 'bg-cream-100 text-espresso-800';
+
+        const cleanCustomerPhone = lead.phone.replace(/\D/g, '');
+        const replyMsg = `Namaste ${lead.name}! 🙏 This is The Roast & Crumb confirming your ${lead.type} (${lead.partySize}) for ${lead.date} at ${lead.time}. Looking forward to hosting you! ☕`;
+        const customerWaHref = cleanCustomerPhone.length >= 7
+          ? `https://wa.me/${cleanCustomerPhone}?text=${encodeURIComponent(replyMsg)}`
+          : buildWhatsAppUrl(replyMsg);
+
+        return `
+          <div class="p-4 sm:p-5 rounded-2xl bg-white border border-cream-200 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="space-y-1.5 flex-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[11px] font-mono font-bold text-espresso-600 bg-cream-100 px-2 py-0.5 rounded">${lead.id}</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full border ${badgeStyles}">${lead.status}</span>
+                <span class="text-xs font-semibold text-terracotta-600 bg-terracotta-100/70 px-2.5 py-0.5 rounded-full">${lead.type}</span>
+                <span class="text-[11px] text-espresso-600">• ${lead.createdAt}</span>
+              </div>
+
+              <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <h4 class="font-bold text-base text-espresso-950">${lead.name}</h4>
+                <span class="text-xs text-espresso-700 font-medium">📞 ${lead.phone}</span>
+                <span class="text-xs text-espresso-600">✉️ ${lead.email}</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold text-espresso-800 pt-0.5">
+                <span>📅 ${lead.date} at ${lead.time}</span>
+                <span>👥 ${lead.partySize}</span>
+              </div>
+
+              <p class="text-xs text-espresso-600 bg-cream-50 p-2.5 rounded-xl border border-cream-200/80 mt-2">
+                <strong class="text-espresso-800">Notes:</strong> ${lead.notes}
+              </p>
+            </div>
+
+            <div class="flex flex-wrap sm:flex-nowrap lg:flex-col items-stretch sm:items-center lg:items-end justify-end gap-2 shrink-0 pt-2 lg:pt-0 border-t lg:border-t-0 border-cream-100">
+              <div class="flex items-center gap-2">
+                <label class="text-[11px] font-semibold text-espresso-600">Status:</label>
+                <select onchange="updateLeadStatus('${lead.id}', this.value)"
+                        class="px-3 py-1.5 rounded-xl bg-cream-50 border border-cream-300 text-xs font-semibold text-espresso-900 focus:outline-none focus:ring-2 focus:ring-terracotta-500">
+                  <option value="New" ${lead.status === 'New' ? 'selected' : ''}>New</option>
+                  <option value="Confirmed" ${lead.status === 'Confirmed' ? 'selected' : ''}>Confirmed</option>
+                  <option value="Completed" ${lead.status === 'Completed' ? 'selected' : ''}>Completed</option>
+                </select>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <a href="${customerWaHref}" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs font-semibold transition-colors">
+                  <span>WhatsApp Reply</span>
+                </a>
+                <button onclick="deleteLead('${lead.id}')" aria-label="Delete Inquiry"
+                        class="p-1.5 rounded-xl bg-red-50 hover:bg-red-600 text-red-600 hover:text-white border border-red-200 transition-colors" title="Delete Entry">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <polyline points="3 6 5 6 21 6"/>
+                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function updateLeadStatus(id, newStatus) {
+      const target = inquiries.find(item => item.id === id);
+      if (target) {
+        target.status = newStatus;
+        saveInquiries();
+        updateBadges();
+        renderAdminLeads();
+      }
+    }
+
+    function deleteLead(id) {
+      inquiries = inquiries.filter(item => item.id !== id);
+      saveInquiries();
+      updateBadges();
+      renderAdminLeads();
+    }
+
+    function resetDemoLeads() {
+      inquiries = JSON.parse(JSON.stringify(SAMPLE_INQUIRIES));
+      saveInquiries();
+      updateBadges();
+      renderAdminLeads();
+    }
+
+    function exportLeadsToCSV() {
+      if (inquiries.length === 0) return;
+
+      const headers = ['Reference ID', 'Status', 'Inquiry Type', 'Guest Name', 'Phone', 'Email', 'Date', 'Time', 'Party Size', 'Notes', 'Submitted'];
+      const rows = inquiries.map(l => [
+        l.id,
+        l.status,
+        l.type,
+        `"${l.name.replace(/"/g, '""')}"`,
+        `"${l.phone.replace(/"/g, '""')}"`,
+        `"${l.email.replace(/"/g, '""')}"`,
+        l.date,
+        l.time,
+        `"${l.partySize.replace(/"/g, '""')}"`,
+        `"${l.notes.replace(/"/g, '""')}"`,
+        `"${l.createdAt.replace(/"/g, '""')}"`
+      ]);
+
+      const csvContent = [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', `roast-and-crumb-inquiries-${getFutureDateString(0)}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
