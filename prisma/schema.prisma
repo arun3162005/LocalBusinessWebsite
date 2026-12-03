@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model MenuItem {
+  id          Int      @id @default(autoincrement())
+  name        String
+  category    String   // "drinks" | "snacks" | "bakery"
+  price       Int      // Price in INR (₹)
+  tag         String
+  description String
+  isAvailable Boolean  @default(true)
+  createdAt   DateTime @default(now())
+}
+
+model Inquiry {
+  id            Int      @id @default(autoincrement())
+  referenceCode String   @unique
+  customerName  String
+  phone         String
+  email         String?
+  inquiryType   String   // "Table Reservation" | "Office / Event Catering" | "Private Birthday High-Tea"
+  bookingDate   DateTime
+  guests        Int
+  notes         String?
+  status        String   @default("New") // "New" | "Confirmed" | "Completed" | "Cancelled"
+  createdAt     DateTime @default(now())
+}
+
+model CafeConfig {
+  id             Int      @id @default(1)
+  cafeName       String   @default("The Roast & Crumb")
+  tagline        String   @default("Chai • Kaapi • Bakery")
+  whatsappNumber String   @default("919876543210")
+  address        String   @default("742, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038")
+  hours          String   @default("Monday – Sunday, 7:00 AM to 10:30 PM")
+  mapEmbedUrl    String
+  updatedAt      DateTime @updatedAt
+}
+
+model AdminUser {
+  id                   Int       @id @default(autoincrement())
+  email                String    @unique
+  name                 String
+  passwordHash         String
+  pinHash              String
+  failedLoginAttempts  Int       @default(0)
+  lockedUntil          DateTime?
+  role                 String    @default("ADMIN")
+  createdAt            DateTime  @default(now())
+}
