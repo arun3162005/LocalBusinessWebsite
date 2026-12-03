@@ -13,9 +13,11 @@ npm run setup
 npm run dev
 ```
 
-`npm run setup` generates Prisma Client, creates the local SQLite database from
-the checked-in schema, and loads the development demo data. The `.env` file and
-database are created on your computer and are intentionally not stored in Git.
+`npm run setup` generates Prisma Client, creates or updates the SQLite database
+from the checked-in schema, and loads the development demo data. The repository
+includes a clean demo database and a development-only `.env` so the storefront
+also opens immediately after cloning. Setup creates the demo admin and sample
+inquiries; do not use those demo credentials or settings for a live deployment.
 
 Open `http://localhost:3000` for the storefront and `http://localhost:3000/admin` for the staff dashboard.
 
@@ -31,7 +33,9 @@ After five failed sign-in attempts, that admin account is locked for 15 minutes.
 
 ## Environment
 
-Copy `.env.example` to `.env`. Set `JWT_SECRET` to a unique random value of at least 32 characters before using the app beyond local development. For example, in PowerShell:
+The committed `.env` is for local development only. Before deploying, configure
+private environment variables on the host and set `JWT_SECRET` to a unique
+random value of at least 32 characters. For example, in PowerShell:
 
 ```powershell
 $rng = [Security.Cryptography.RandomNumberGenerator]::Create()
@@ -40,8 +44,9 @@ $rng.GetBytes($bytes)
 [Convert]::ToBase64String($bytes)
 ```
 
-Copy the generated value into `JWT_SECRET`. The example value is rejected in production.
+Use the generated value as `JWT_SECRET`. The development example value is
+rejected in production.
 
-The default database is `prisma/dev.db`. SQLite is intended for a single app instance with a persistent, writable filesystem. For production, set `DATABASE_URL` to a database file on the host's persistent volume and back it up regularly. Do not use an ephemeral serverless filesystem or run multiple app instances against a local SQLite file. The schema can be changed to PostgreSQL when a managed database is preferred.
+The demo database is `prisma/github-demo.db`. SQLite is intended for a single app instance with a persistent, writable filesystem. For production, set `DATABASE_URL` to a database file on the host's persistent volume and back it up regularly. Do not use an ephemeral serverless filesystem or run multiple app instances against a local SQLite file. The schema can be changed to PostgreSQL when a managed database is preferred.
 
 The cafe settings can be edited by staff in the dashboard. Menu items and inquiries are stored in the database. `npm run build` generates Prisma Client and builds the production app; use `npm start` to serve that build.
