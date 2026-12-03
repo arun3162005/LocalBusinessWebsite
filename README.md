@@ -9,10 +9,13 @@ Requirements: Node.js 20 or newer and npm.
 ```powershell
 npm ci
 Copy-Item .env.example .env
-npm run db:push
-npm run db:seed
+npm run setup
 npm run dev
 ```
+
+`npm run setup` generates Prisma Client, creates the local SQLite database from
+the checked-in schema, and loads the development demo data. The `.env` file and
+database are created on your computer and are intentionally not stored in Git.
 
 Open `http://localhost:3000` for the storefront and `http://localhost:3000/admin` for the staff dashboard.
 
